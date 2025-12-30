@@ -1,0 +1,50 @@
+html, body {
+  margin: 0;
+  background: white; /* 반드시 실제 흰색 */
+}
+
+#wrapper {
+  position: relative;
+  height: 5000px;
+}
+
+.axis {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+}
+
+.stage {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.stage img {
+  display: block;
+}
+
+.stage-0 { top: 300px; }
+.stage-1 { top: 1300px; }
+.stage-2 { top: 2600px; }
+.stage-final { top: 3900px; }
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  pointer-events: none;
+}
+.stage-1 .overlay {
+  transform: translate(-50%, -50%) translate(30px, -90px) scale(0.85);
+}
+
+.stage-2 .overlay {
+  transform: translate(-50%, -50%) translate(-20px, -40px) scale(0.72);
+}
+body.invert {
+  filter: invert(1);
+}
